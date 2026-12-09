@@ -1,0 +1,3 @@
+$ curl -sS -X POST -H Content-Type:\ application/json -d \{\"username\":\"course_demo\"\,\"password\":\"DemoOnly123\!\"\} http://127.0.0.1:5000/register
+{"message":"User registered successfully","username":"course_demo"}
+HTTP 201
